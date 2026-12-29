@@ -1,6 +1,6 @@
 <img src="./sky-v2.svg" width="100%" alt="Soumyodeep — Software Engineer. A pixel city at sunset." />
 
-### hey, i'm soumyodeep.
+### Hey, I'm Soumyodeep Chakraborty.
 
 I enjoy building software and figuring out what happens under the hood.  
 Usually somewhere between backend engineering, distributed systems and developer tooling.
