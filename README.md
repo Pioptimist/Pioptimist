@@ -1,10 +1,10 @@
-<img src="./sky.svg" width="100%" alt="Soumyodeep — Software Engineer. A pixel city at sunset." />
+<img src="./sky-v2.svg" width="100%" alt="Soumyodeep — Software Engineer. A pixel city at sunset." />
 
 ### hey, i'm soumyodeep.
 
 I enjoy building software and figuring out what happens under the hood.  
 Usually somewhere between backend engineering, distributed systems and developer tooling.
 
-<img src="./stack.svg" width="100%" alt="Node.js, Express, PostgreSQL, Redis, Docker, JavaScript and C++" />
+<img src="./node.svg" width="90" alt="Node.js" title="Node.js" /> <img src="./express.svg" width="90" alt="Express" title="Express" /> <img src="./postgres.svg" width="90" alt="PostgreSQL" title="PostgreSQL" /> <img src="./redis.svg" width="90" alt="Redis" title="Redis" /> <img src="./docker.svg" width="90" alt="Docker" title="Docker" /> <img src="./javascript.svg" width="90" alt="JavaScript" title="JavaScript" /> <img src="./cpp.svg" width="90" alt="C++" title="C++" /> 
 
-[![Portfolio](./portfolio.svg)]([YOUR_PORTFOLIO_URL](https://my-portfolio.soumyodeep.online/)) &nbsp; [![LinkedIn](./linkedin.svg)]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/soumyodeep-chakraborty-851ba6325/))
+<a href="https://example.com/portfolio"><img src="./portfolio.svg" alt="Portfolio" /></a> &nbsp; <a href="https://example.com/linkedin"><img src="./linkedin.svg" alt="LinkedIn" /></a>
