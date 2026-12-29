@@ -7,4 +7,4 @@ Usually somewhere between backend engineering, distributed systems and developer
 
 <img src="./stack.svg" width="100%" alt="Node.js, Express, PostgreSQL, Redis, Docker, JavaScript and C++" />
 
-[![Portfolio](./portfolio.svg)](YOUR_PORTFOLIO_URL) &nbsp; [![LinkedIn](./linkedin.svg)](YOUR_LINKEDIN_URL)
+[![Portfolio](./portfolio.svg)]([YOUR_PORTFOLIO_URL](https://my-portfolio.soumyodeep.online/)) &nbsp; [![LinkedIn](./linkedin.svg)]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/soumyodeep-chakraborty-851ba6325/))
