@@ -1,6 +1,6 @@
 <img src="./midnight.svg" width="100%" alt="Soumyodeep — Software Engineer. A pixel city under a crescent moon." />
 
-### hey, i'm soumyodeep.
+### Hey, I'm Soumyodeep Chakraborty.
 
 I enjoy building software and figuring out what happens under the hood.  
 Usually somewhere between backend engineering, distributed systems and developer tooling.
@@ -11,4 +11,4 @@ Usually somewhere between backend engineering, distributed systems and developer
 
 ### Find Me
 
-<a href="https://example.com/portfolio"><img src="./portfolio.svg" alt="Portfolio" /></a> &nbsp; <a href="https://example.com/linkedin"><img src="./linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://my-portfolio.soumyodeep.online/"><img src="./portfolio.svg" alt="Portfolio" /></a> &nbsp; <a href="https://www.linkedin.com/in/soumyodeep-chakraborty-851ba6325/"><img src="./linkedin.svg" alt="LinkedIn" /></a>
